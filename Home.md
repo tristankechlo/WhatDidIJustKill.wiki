@@ -1,7 +1,7 @@
-<insert image>
-
+![entity normal](https://i.ibb.co/1MXM1y4/entity-normal.png)  
+  
 **displays a small toast with information about the mob you just killed**  
-![entity normal](https://i.ibb.co/1MXM1y4/entity-normal.png)
+
 
 ## Configuration
 
