@@ -44,7 +44,8 @@ time in ms after which the toast disappears
 &#45; default: 2000  
 &#45; min-value: 250  
 &#45; max-value: 20000  
-### player.theme (since v1.1.0)
+
+### entity.theme (since v1.1.0)
 which style of toast should be used  
 &#45; type: string  
 &#45; default: `ADVANCEMENT`  
@@ -95,6 +96,8 @@ all mobs in here will not trigger a toast when killed
 ---
 
 ### Themes
+example images of the possible themes
+
 #### ADVANCEMENT
 <img src="https://i.ibb.co/fGTXPQ4/theme-advancement.png" alt="theme-advancement" border="0">  
 
