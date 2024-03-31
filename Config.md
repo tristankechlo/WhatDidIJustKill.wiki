@@ -15,7 +15,7 @@ time in ms after which the toast disappears
 which style of toast should be used  
 &#45; type: string  
 &#45; default: `ADVANCEMENT`  
-&#45; options: `ADVANCEMENT`, `REIPCE`, `TUTORIAL` ([see previews here](https://github.com/tristankechlo/WhatDidIJustKill/wiki/config#Themes))  
+&#45; options: `ADVANCEMENT`, `REIPCE`, `TUTORIAL` ([see previews here](#Themes))  
 
 
 ### player.first_line
