@@ -11,6 +11,13 @@ time in ms after which the toast disappears
 &#45; min-value: 250  
 &#45; max-value: 20000  
 
+### player.theme (since v1.1.0)
+which style of toast should be used  
+&#45; type: string  
+&#45; default: `ADVANCEMENT`  
+&#45; options: `ADVANCEMENT`, `REIPCE`, `TUTORIAL` ([see previews here](https://github.com/tristankechlo/WhatDidIJustKill/wiki/config#Themes))  
+
+
 ### player.first_line
 what text to display in the first line of the toast  
 &#45; type: string  
@@ -37,6 +44,12 @@ time in ms after which the toast disappears
 &#45; default: 2000  
 &#45; min-value: 250  
 &#45; max-value: 20000  
+### player.theme (since v1.1.0)
+which style of toast should be used  
+&#45; type: string  
+&#45; default: `ADVANCEMENT`  
+&#45; options: `ADVANCEMENT`, `REIPCE`, `TUTORIAL` ([see previews here](https://github.com/tristankechlo/WhatDidIJustKill/wiki/config#Themes))  
+
 
 ### entity.first_line
 what text to display in the first line of the toast  
@@ -63,12 +76,14 @@ all mobs in here will not trigger a toast when killed
 	"player": {
 		"show_toast": true,
 		"timeout": 2000,
+                "theme": "ADVANCEMENT",
 		"first_line": "KILLED",
 		"second_line": "DISTANCE"
 	},
 	"entity": {
 		"show_toast": "NOT_EXCLUDED",
 		"timeout": 5000,
+                "theme": "ADVANCEMENT",
 		"first_line": "KILLED_DISTANCE",
 		"second_line": "ENTITY_TYPE",
 		"excludes": [
@@ -77,3 +92,14 @@ all mobs in here will not trigger a toast when killed
 	}
 }
 ```
+---
+
+### Themes
+#### ADVANCEMENT
+<img src="https://i.ibb.co/fGTXPQ4/theme-advancement.png" alt="theme-advancement" border="0">  
+
+#### RECIPE
+<img src="https://i.ibb.co/PQ79D13/theme-recipe.png" alt="theme-recipe" border="0">  
+
+#### TUTORIAL
+<img src="https://i.ibb.co/jRRjDcD/theme-tutorial.png" alt="theme-tutorial" border="0">
