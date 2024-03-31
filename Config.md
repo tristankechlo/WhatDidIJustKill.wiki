@@ -36,7 +36,7 @@ what text to display in the second line of the toast
 whether or not the toast should appear when a entity got killed  
 &#45; type: string  
 &#45; default: `NOT_EXCLUDED`  
-&#45; options: `ALL`, `ONLY_NAMED`, `NOT_EXCLUDED`, `NONE`  
+&#45; options: `ALL` (show toast for all mobs), `ONLY_NAMED` (show toast only for mobs with special names), `NOT_EXCLUDED` (show toast for all mobs that are not excluded), `NONE` (toasts for mobs disabled)  
 
 ### entity.timeout
 time in ms after which the toast disappears  
