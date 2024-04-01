@@ -19,7 +19,7 @@
     1. while the game is running: `/whatdidijustkill config reload`
     2. while the game is stopped: the config will be loaded once you start the client
 
-> [!CAUTION]
+> [!WARNING]
 > If you try to sync a config with incorrect syntaxt, it will reset to the default values!
 
 ### How to reset the configs?
