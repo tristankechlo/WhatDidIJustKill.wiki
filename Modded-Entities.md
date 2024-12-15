@@ -8,10 +8,10 @@ The icons need to be in the same namespace your entities are registered to.
 ## Examples for the locations
 
 The Vanilla pig with the id `minecraft:pig` has the mob category `creature`,  
-so their icon is expected to be at `minecraft:textures/entity_icon/creature/pig.png`.  
+so their icon is expected to be at `assets/minecraft/textures/entity_icon/creature/pig.png`.  
   
 The kobold from The Twilight Forest with the id `twilightforest:kobold` has the mob category `monster`,  
-so their icon is expected to be at `twilightforest:textures/entity_icon/monster/kobold.png`.  
+so their icon is expected to be at `assets/twilightforest/textures/entity_icon/monster/kobold.png`.  
 
 ## Texture formats
 
